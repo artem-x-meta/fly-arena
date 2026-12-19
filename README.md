@@ -183,7 +183,7 @@ options, including diagnostic and ablation controls.
 
 ## License and attribution
 
-Project code is available under the [MIT License](LICENSE). Connectome data
+Project code is available under the [MITNC-1.0 License](LICENSE). Connectome data
 come from [MaleCNS v1.0](https://male-cns.janelia.org/download/) under CC BY 4.0.
 The physical body and walking controller come from
 [NeuroMechFly / FlyGym](https://github.com/NeLy-EPFL/flygym), with physics provided

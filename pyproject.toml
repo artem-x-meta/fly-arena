@@ -7,7 +7,7 @@ name = "male-cns-arena"
 version = "0.3.0"
 description = "An experimental MaleCNS connectome and NeuroMechFly arena"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE", "THIRD_PARTY.md", "licenses/*.txt"]
 requires-python = ">=3.12,<3.13"
 dependencies = [
